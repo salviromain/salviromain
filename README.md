@@ -12,7 +12,7 @@
   <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
 </p>
 
-I build AI and data science tools for real-world problems. I’m pursuing dual master’s degrees in Computer Science at the **University of Illinois Chicago** and Data Science & Engineering at **Politecnico di Torino**. Currently working at **Schnuck Markets** as **Data Science & Gen AI Intern** from May 2026.
+I build AI and data science tools for real-world problems. I’m pursuing dual master’s degrees in Computer Science at the **University of Illinois Chicago** and Data Science & Engineering at **Politecnico di Torino**. Data Science & Gen AI Intern at **Schnuck Markets** (May–Dec 2026).
 
 ## ✨ At a glance
 
@@ -25,7 +25,7 @@ I build AI and data science tools for real-world problems. I’m pursuing dual m
 
 ## 🚀 Selected projects
 
-**Data Science & Gen AI Intern · Schnuck Markets** · Remote, St. Louis · Jun 2026–Present  
+**Data Science & Gen AI Intern · Schnuck Markets** · Remote, St. Louis · May 2026–Dec 2026  
 I owned both projects end to end—building, demos, analyst training, guides, and biweekly manager updates.
 
 ### 🛒 POS Exception Agent · Asset Protection
@@ -56,7 +56,7 @@ Causal study estimating a **+0.73–0.77 point** average effect on a 1–7 attac
 **Tools:** Python · Sentence Transformers · scikit-learn · pandas · Mistral Small
 
 ### 🤖 [Mitigating Sycophancy in LLMs](https://github.com/salviromain/RLHF_sycophancy)
-Fine-tuning and evaluation pipeline exploring ways to reduce sycophantic model behavior.
+Generate → critique → revise pipeline that makes an LLM check its own answers. On Llama 3 8B, GPT-4o judges preferred the revision in 73% of the cases that needed one, and in 84.5% of adversarial prompts designed to push the model toward a wrong answer.
 
 **Tools:** Python · PyTorch · Transformers · TRL · PEFT · Unsloth
 
