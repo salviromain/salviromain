@@ -16,11 +16,9 @@ Data scientist and AI engineer in Chicago. I build LLM systems that answer from 
 
 I owned two production projects end to end: building, evaluation, demos, analyst training and guides. Code and data are company property, so this section has no links.
 
- 
 🟢 **POS exception agent (Asset Protection).** Analysts ask questions in plain English over billions of point-of-sale rows. I built the BigQuery views it queries and the read-only safeguards around it. In October 2026 it was the most-used agent on the company's Gemini Enterprise (18 monthly users, 219 sessions). It answers 40/40 of its evaluation questions after prompt changes for Asset Protection terms. I chose Gemini 2.5 Flash after comparing models on quality, latency and cost.
 *Python, Google ADK, Vertex AI, BigQuery, SQL, Domo, Sheets API*
 
- 
 🟢 **Automated ad proofing (Marketing).** Checks the prices and sizes on promotional PDFs against the source pricing data, on scheduled runs. Marketing estimates proofing time fell from 100+ to about 5 hours a week, for about $4 a week in API costs. In testing it caught 33 of 33 planted price and size errors; adding the PDF's embedded text to the model's input improved detection of symbol errors.
 *Python, Gemini 2.5, PyMuPDF, Pydantic, GCP scheduled jobs, Drive/Sheets/Chat APIs*
 
@@ -76,9 +74,9 @@ Observational causal study on WildChat: 144,439 user–model turn pairs, with th
 *Python, EconML, Sentence Transformers, scikit-learn, SciPy, Mistral Small*
 
 ### ⚪ Other course projects
-- **[Quadruped locomotion with domain randomization](https://github.com/MattiaSernia294330/quadruped-rl-locomotion)** (team of 4): PPO in MuJoCo with a shaped reward for reaching targets on slopes. Reaches a fixed target in 100% of test episodes, with fixed and with randomized limb masses; random targets only 24%. Earlier: REINFORCE, actor-critic and PPO with uniform domain randomization on Hopper ([code](https://github.com/salviromain/rl_mldl_25)).  
-- **[Speaker age estimation](https://github.com/salviromain/Age-Estimation-Regression)** (with Mattia Sernia): 9.056 RMSE, ranked in the top 2 of 200 on the course leaderboard, with Ridge on degree-2 features from librosa (MFCCs, spectral features, speaking rate). Found that the "word count" feature counted English words only: 13% of samples showed zero words, 91% of them from Igbo speakers who were in fact talking.  
-- **[Spectral clustering from scratch](https://github.com/salviromain/Spectral-Clustering)** (with Mattia Sernia): MATLAB app with k-NN graphs, normalized and unnormalized Laplacians, and our own inverse power method with deflation. ARI 1.00 on spirals where K-means gets −0.01; 0.77 vs 0.73 on Iris, because the normalized Laplacian separates the two close species.  
+- **[Quadruped locomotion with domain randomization](https://github.com/MattiaSernia294330/quadruped-rl-locomotion)** (team of 4): PPO in MuJoCo with a shaped reward for reaching targets on slopes. Reaches a fixed target in 100% of test episodes, with fixed and with randomized limb masses; random targets only 24%. Earlier: REINFORCE, actor-critic and PPO with uniform domain randomization on Hopper ([code](https://github.com/salviromain/rl_mldl_25)).
+- **[Speaker age estimation](https://github.com/salviromain/Age-Estimation-Regression)** (with Mattia Sernia): 9.056 RMSE, ranked in the top 2 of 200 on the course leaderboard, with Ridge on degree-2 features from librosa (MFCCs, spectral features, speaking rate). Found that the "word count" feature counted English words only: 13% of samples showed zero words, 91% of them from Igbo speakers who were in fact talking.
+- **[Spectral clustering from scratch](https://github.com/salviromain/Spectral-Clustering)** (with Mattia Sernia): MATLAB app with k-NN graphs, normalized and unnormalized Laplacians, and our own inverse power method with deflation. ARI 1.00 on spirals where K-means gets −0.01; 0.77 vs 0.73 on Iris, because the normalized Laplacian separates the two close species.
 
 ---
 
