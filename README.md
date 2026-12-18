@@ -6,6 +6,14 @@ Data scientist and AI engineer in Chicago. I build LLM systems that answer from 
 - **Data Science & Gen AI Intern, Schnuck Markets (May–December 2026):** built and shipped two production AI tools.
 - **Education:** M.S. Computer Science, University of Illinois Chicago, and M.S. Data Science & Engineering, Politecnico di Torino, both December 2026.
 
+## How I work
+
+I care about the last 15%: the edge cases, the failure modes and the evaluation, because that's where AI systems break. I use AI tools to move fast, but I can explain every decision in my code. Before building, I learn the data and the business so I ask the right questions.
+
+## Outside of work
+
+Italian and French, based in Chicago. Former semi-pro soccer player and goalkeeper coach.
+
 [LinkedIn](https://www.linkedin.com/in/romain-salvi-dsml/) · [AGI 2026 paper](https://doi.org/10.1007/978-3-032-33195-3_18)
 
 **Key:** 🟢 deployed  ·  🔵 research  ·  ⚪ course project
