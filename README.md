@@ -18,7 +18,7 @@ I build AI and data science tools for real-world problems. I’m pursuing dual m
 
 | | Impact |
 |---|---|
-| 🛒 **Retail AI agent** | 18 monthly users · 219 monthly sessions · data delay cut from 1 day to 15 minutes |
+| 🛒 **Retail analytics AI agent** | Most used agent across my company, Schnuck Markets  |
 | 🧾 **Ad proofing** | 100+ hours/week → ~5 hours/week · ~$4/week in API costs |
 | 🏙️ **Civic data assistant** | Answer correctness 84.4% → 100% on 87 eval questions · 15/15 held out · 4.1 s p95 · ~$0.003/question |
 | 📄 **Research** | Co-authored paper published in the AGI 2026 proceedings |
