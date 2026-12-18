@@ -1,92 +1,93 @@
-<h1 align="center">Hi, I'm Romain 👋</h1>
+# Romain Salvi
 
-<p align="center">
-  <strong>Data Scientist · AI Engineer · LLM Systems</strong><br>
-  Chicago, IL · <a href="https://www.linkedin.com/in/romain-salvi-dsml/">LinkedIn</a> · <a href="https://github.com/salviromain">GitHub</a>
-</p>
+Data scientist and AI engineer in Chicago. I build LLM systems that answer from real data, and statistical models I test against the strongest baseline I can find.
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Generative_AI-6C4CE3?style=flat-square" alt="Generative AI">
-  <img src="https://img.shields.io/badge/Data_Science-168AAD?style=flat-square" alt="Data Science">
-  <img src="https://img.shields.io/badge/Responsible_AI-2A9D8F?style=flat-square" alt="Responsible AI">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
-</p>
+- **Now:** Data Science & Gen AI intern at Schnuck Markets (May–December 2026), shipping two production AI tools.
+- **Research:** M.S. thesis at Pirouette Software on hardware signals during LLM inference, with Prof. Ouri Wolfson. Published at AGI 2026 (Springer LNAI).
+- **Education:** M.S. Computer Science, University of Illinois Chicago, and M.S. Data Science & Engineering, Politecnico di Torino, both December 2026.
 
-I build AI and data science tools for real-world problems. I’m pursuing dual master’s degrees in Computer Science at the **University of Illinois Chicago** and Data Science & Engineering at **Politecnico di Torino**. Data Science & Gen AI Intern at **Schnuck Markets** (May–Dec 2026).
+[LinkedIn](https://www.linkedin.com/in/romain-salvi-dsml/) · [AGI 2026 paper](https://doi.org/10.1007/978-3-032-33195-3_18)
 
-## ✨ At a glance
+**Color key:** ![deployed: in use or live](https://img.shields.io/badge/deployed-in_use_or_live-2E7D32?style=flat-square) ![research: paper, thesis or locked-test study](https://img.shields.io/badge/research-paper%2C_thesis_or_locked--test_study-1565C0?style=flat-square) ![course: graded project](https://img.shields.io/badge/course-graded_project-546E7A?style=flat-square)
 
-| | Impact |
-|---|---|
-| 🛒 **Retail analytics AI agent** | Most used agent across my company, Schnuck Markets  |
-| 🧾 **Ad proofing automation at Schnucks** | 100+ hours/week → ~5 hours/week · ~$4/week in API costs |
-| 🏙️ **Personal Chicago civic data assistant** | Answer correctness raised from 84.4% → 100% on 87 eval questions · 15/15 held out · 4.1 s p95 · ~$0.003/question |
-| 📄 **Research** | Co-authored paper published in AGI 2026 and Springer's LNAI |
+---
 
-## 🚀 Selected projects
+## At Schnuck Markets (2026)
 
-**Data Science & Gen AI Intern · Schnuck Markets** · Remote, St. Louis · May 2026–Dec 2026  
-I owned both projects end to end—building, demos, analyst training, guides, and biweekly manager updates.
+I owned two production projects end to end: building, evaluation, demos, analyst training and guides. Code and data are company property, so this section has no links.
 
-### 🛒 POS Exception Agent · Asset Protection
-Natural-language analytics across billions of point-of-sale rows. Built efficient BigQuery views and read-only safeguards; the agent became the company’s most-used Gemini Enterprise agent in October 2026 (**18 monthly users, 219 sessions**). Prompt updates for Asset Protection terminology improved evaluation results from **35/35 standard questions to 40/40**. Shipped Gemini 2.5 Flash after comparing quality, latency, and cost.
+![deployed: Schnucks](https://img.shields.io/badge/deployed-Schnucks-2E7D32?style=flat-square) ![usage: most-used Gemini Enterprise agent, Oct 2026](https://img.shields.io/badge/usage-most--used_Gemini_Enterprise_agent%2C_Oct_2026-2E7D32?style=flat-square) ![eval: 40/40](https://img.shields.io/badge/eval-40%2F40-2E7D32?style=flat-square)  
+**POS exception agent (Asset Protection).** Analysts ask questions in plain English over billions of point-of-sale rows. I built the BigQuery views it queries and the read-only safeguards around it. In October 2026 it was the most-used agent on the company's Gemini Enterprise (18 monthly users, 219 sessions). It answers 40/40 of its evaluation questions after prompt changes for Asset Protection terms. I chose Gemini 2.5 Flash after comparing models on quality, latency and cost.
+*Python, Google ADK, Vertex AI, BigQuery, SQL, Domo, Sheets API*
 
-**Tools:** Python · Google ADK · Vertex AI · Gemini Enterprise · BigQuery · SQL · Domo · Google Sheets API
+![deployed: Schnucks](https://img.shields.io/badge/deployed-Schnucks-2E7D32?style=flat-square) ![proofing time: 100+ → ~5 hrs/week](https://img.shields.io/badge/proofing_time-100%2B_%E2%86%92_~5_hrs%2Fweek-2E7D32?style=flat-square) ![testing: 33/33 planted errors caught](https://img.shields.io/badge/testing-33%2F33_planted_errors_caught-2E7D32?style=flat-square)  
+**Automated ad proofing (Marketing).** Checks the prices and sizes on promotional PDFs against the source pricing data, on scheduled runs. Marketing estimates proofing time fell from 100+ to about 5 hours a week, for about $4 a week in API costs. In testing it caught 33 of 33 planted price and size errors; adding the PDF's embedded text to the model's input improved detection of symbol errors.
+*Python, Gemini 2.5, PyMuPDF, Pydantic, GCP scheduled jobs, Drive/Sheets/Chat APIs*
 
-### 🧾 Automated Ad-Proofing · Marketing
-Automated checks of promotional PDFs against source pricing data. Marketing estimated proofing time fell from **100+ to about 5 hours/week**; API costs are about **$4/week**. Caught **33/33 planted price and size errors** in testing; adding embedded PDF text improved symbol-error detection. Expanding to more ad types.
+---
 
-**Tools:** Python · Gemini 2.5 · PyMuPDF · Pydantic · Jupyter · GCP · scheduled runs · Drive/Sheets APIs · Google Chat
+## Projects
 
-> Schnuck Markets code, data, and implementation details are company property; I share this work at a high level.
+### [Chicago Civic Data Assistant](https://github.com/salviromain/chicago-civic-assistant)
+![deployed: Cloud Run](https://img.shields.io/badge/deployed-Cloud_Run-2E7D32?style=flat-square) ![vs. same LLM alone: 27% → 100% correct](https://img.shields.io/badge/vs._same_LLM_alone-27%25_%E2%86%92_100%25_correct-2E7D32?style=flat-square) ![held-out: 15/15](https://img.shields.io/badge/held--out-15%2F15-2E7D32?style=flat-square)
 
-### 🏙️ [Chicago Civic Data Assistant](https://github.com/salviromain/chicago-civic-assistant)
-Ask about Chicago in plain English and get answers that cite their sources: **Text-to-SQL** over 1.8M+ 311 requests, building violations and permits, and **RAG** over the Municipal Code and the proposed 2027 budget, or both in one answer. It refuses when the sources don't support an answer. On 87 hand-built questions, fixes driven by an eval harness raised answer correctness from **84.4% to 100%** and SQL execution accuracy from **79.1% to 97.7%**; **15/15** on a held-out set scored once. **2.3 s / 4.1 s** p50/p95, about **$0.003** per question. Model-written SQL is parsed against an allow-list and run under a read-only role; deployed on Cloud Run with rate limits and an eval gate in CI.
+Answers questions about Chicago from the city's data and law, with a citation for every claim. An LLM router sends each question to Text-to-SQL (1.8M+ 311 requests, building violations and permits in Postgres), to retrieval over the Municipal Code and the proposed 2027 budget (pgvector), or to both.
 
-**Tools:** Python · FastAPI · PostgreSQL · pgvector · Gemini · sqlglot · Docker · Cloud Run · Neon · GitHub Actions
+- **Why it's needed:** the same model without data or documents got 27% of the 87 eval questions right, and 17 of the 38 answers it gave were wrong, such as citing code sections that were replaced years ago and inventing budget amounts. With the pipeline: 100% on the 87, and 15/15 on a held-out set written before the final fixes and scored once.
+- **Fixes came from reading failures, not from tuning prompts:** the model kept dropping city-generated 311 requests, counting duplicates and hiding ties behind `LIMIT 1`. These rules are now checked in code against the question's wording ([`sql_review.py`](https://github.com/salviromain/chicago-civic-assistant/blob/main/app/sql_review.py)), and a violation is sent back to the model to fix. SQL execution accuracy went from 79.1% to 97.7%.
+- **The LLM never reaches the database directly:** its SQL is parsed with sqlglot (one `SELECT`, three tables, allow-listed functions; 32 hostile queries refused) and runs as a read-only role inside a read-only transaction with a timeout. Citations are built in code from the sources the model actually saw; an answer with no valid citation becomes a refusal.
+- **Measured, not assumed:** one-change-at-a-time experiments (vector search beat hybrid BM25 + vector; a cross-encoder reranker and fixed-size chunks were rejected), an LLM judge checked by hand against 20 verdicts, and an eval gate in CI. 2.3 s / 4.1 s p50/p95, about $0.003 a question, on Cloud Run.
 
-### 🧠 [Discovering Machine Correlates of Consciousness](https://github.com/salviromain/mccviahat)
-Pirouette Software research on hardware signals during LLM inference. Published in the **AGI 2026 proceedings** (Springer LNAI 16855). [Paper](https://arxiv.org/abs/2608.28824)
+*Python, FastAPI, PostgreSQL + pgvector, sqlglot, Gemini, Docker, Cloud Run, GitHub Actions · 199 tests · [build log](https://github.com/salviromain/chicago-civic-assistant/blob/main/docs/BUILD_LOG.md)*
 
-**Tools:** Python · llama.cpp · Docker · Linux `perf` · CloudLab
+### [Can a model beat the football betting market?](https://github.com/salviromain/soccer-market-model)
+![research: locked test, opened once](https://img.shields.io/badge/research-locked_test%2C_opened_once-1565C0?style=flat-square) ![gap to closing line: 0.011 log loss](https://img.shields.io/badge/gap_to_closing_line-0.011_log_loss-1565C0?style=flat-square)
 
-### 💬 [Does Empathetic AI Language Cause User Attachment?](https://github.com/salviromain/llm-empathy-causal-study)
-Causal study estimating a **+0.73–0.77 point** average effect on a 1–7 attachment scale, with effects varying across users.
+Match-outcome models for Europe's top five leagues, tested against the hardest benchmark there is: the de-vigged Pinnacle / Betfair closing line.
 
-**Tools:** Python · Sentence Transformers · scikit-learn · pandas · Mistral Small
+- **Models:** Dixon-Coles with time decay, a prior for promoted teams and a goals/xG blend; an XGBoost Poisson goals model on as-of features (Elo, xG form, rest days including European fixtures, league-table stakes). Both output full scoreline grids, so 1X2 and Over/Under come from the same distribution.
+- **Built so I couldn't fool myself:** walk-forward refits only, with leakage tests that edit future results and check that earlier forecasts don't change. Development, selection and a **locked test** (2024/25–2025/26) that the code refuses to forecast twice. The betting rule was committed before the test was opened.
+- **Result:** on 3,392 test matches the final blend is 0.011 log loss behind the closing line (95% CI [0.007, 0.016]), with no sign of overfitting. It does **not** beat the market: combined with the closing price it gets a negative weight, and the pre-registered betting rule lost 11.5%, as the backtest predicted. A no-model control shows the apparent profit comes from price differences between bookmakers, not from forecasting.
+- **Season Monte Carlo** (20,000 runs) for title, top-4 and relegation chances, checked on past seasons stopped at ¼, ½ and ¾ of the way through.
 
-### 🤖 [Mitigating Sycophancy in LLMs](https://github.com/salviromain/RLHF_sycophancy)
-Generate → critique → revise pipeline that makes an LLM check its own answers. On Llama 3 8B, GPT-4o judges preferred the revision in 73% of the cases that needed one, and in 84.5% of adversarial prompts designed to push the model toward a wrong answer.
+*Python, XGBoost, MLflow, Streamlit, uv · tests include leakage checks · [decision log](https://github.com/salviromain/soccer-market-model/blob/main/docs/decisions.md)*
 
-**Tools:** Python · PyTorch · Transformers · TRL · PEFT · Unsloth
+### [Machine Correlates of Consciousness](https://github.com/salviromain/mccviahat) · Pirouette Software · M.S. thesis + AGI 2026 paper
+![research: AGI 2026 + M.S. thesis](https://img.shields.io/badge/research-AGI_2026_%2B_M.S._thesis-1565C0?style=flat-square) ![result: 70B & 405B separate, Holm-corrected](https://img.shields.io/badge/result-70B_%26_405B_separate%2C_Holm--corrected-1565C0?style=flat-square)
 
-### 🎙️ [Speaker Age Estimation](https://github.com/salviromain/Age-Estimation-Regression)
-Ridge regression model achieved **9.056 RMSE**; ranked **top 2 of 200** in the course leaderboard.
+Does the hardware running an LLM behave differently when the model reads emotional text? Thesis research at Pirouette Software, with Prof. Ouri Wolfson (UIC).
 
-**Tools:** Python · pandas · NumPy · librosa · scikit-learn
+- **Setup:** Llama 3.1 8B, 70B and 405B (4-bit, llama.cpp in Docker) on reserved bare-metal CloudLab nodes, with hardware and kernel counters recorded by Linux `perf`. Emotional, neutral (matched for length in the model's own tokens) and copy-instruction control prompts, run in randomized rounds with a reboot between conditions so node, day and drift effects cancel. More than 15,000 inferences.
+- **Analysis:** each prompt split into reading and writing phases; within-round differences, sign-flip randomization tests, and a Holm correction over all 66 tests.
+- **Result:** while reading the prompt, the 70B and 405B separate emotional from neutral text in the CPU's core power-throttle signal on every machine, and still do when any one machine is left out. The 8B does not, and whole recordings show nothing. This is not yet shown to be about emotion: the texts also differ in vocabulary and topic, so shuffled-word controls come next.
 
-### 🔎 [Spectral Clustering](https://github.com/salviromain/Spectral-Clustering)
-Interactive MATLAB app; normalized-Laplacian spectral clustering reached **0.77 ARI** vs. **0.73** for K-means on modified Iris data.
+*Python, llama.cpp, Docker, Linux `perf`, CloudLab · [paper](https://doi.org/10.1007/978-3-032-33195-3_18) (Springer LNAI 16855) · [arXiv](https://arxiv.org/abs/2608.28824)*
 
-**Tools:** MATLAB App Designer · `eigs` · inverse power method · DBSCAN · K-means
+### [Mitigating sycophancy in LLMs](https://github.com/salviromain/RLHF_sycophancy) · with Andrea Bellocci
+![course: UIC CS 594](https://img.shields.io/badge/course-UIC_CS_594-546E7A?style=flat-square) ![adversarial prompts: 84.5% revisions preferred](https://img.shields.io/badge/adversarial_prompts-84.5%25_revisions_preferred-546E7A?style=flat-square)
 
-## 🧰 Languages & Tools
+A model generates an answer, critiques it for sycophancy, and revises only if the critique found a problem; three GPT-4o judges compare the original and the revision. On Llama 3 8B, judges preferred 73% of needed revisions, and 84.5% on adversarial prompts that push toward a wrong answer. It helped large models (Mistral Small 85%) and not Mistral 7B (26%), whose critiques were too shallow. A second stage, LoRA fine-tuning Llama 3 8B on 958 critique traces to skip the extra calls, did not generalize; the report explains why.
+*PyTorch, Transformers, TRL, PEFT, Unsloth, Azure OpenAI*
 
-**Languages**  
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"> <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square" alt="SQL"> <img src="https://img.shields.io/badge/MATLAB-E16737?style=flat-square" alt="MATLAB"> <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java"> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=white" alt="JavaScript">
+### [Does empathetic AI language cause user attachment?](https://github.com/dangolofrancesco/llm-empathy-causal-study) · with Francesco D'Angolo
+![course: UIC CS 520](https://img.shields.io/badge/course-UIC_CS_520-546E7A?style=flat-square) ![effect: +0.73 to +0.77 on a 1–7 scale](https://img.shields.io/badge/effect-%2B0.73_to_%2B0.77_on_a_1%E2%80%937_scale-546E7A?style=flat-square)
 
-**AI & Machine Learning**  
-<img src="https://img.shields.io/badge/Vertex%20AI-4285F4?style=flat-square&logo=googlecloud&logoColor=white" alt="Vertex AI"> <img src="https://img.shields.io/badge/Google%20ADK-4285F4?style=flat-square&logo=googlecloud&logoColor=white" alt="Google ADK"> <img src="https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" alt="Gemini"> <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" alt="PyTorch"> <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" alt="scikit-learn"> <img src="https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="pandas"> <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" alt="NumPy"> <img src="https://img.shields.io/badge/Pydantic-E92063?style=flat-square&logo=pydantic&logoColor=white" alt="Pydantic"> <img src="https://img.shields.io/badge/EconML-204B7B?style=flat-square" alt="EconML">
+Observational causal study on WildChat: 144,439 user–model turn pairs, with the reply's empathy and the user's next-message attachment each rated 1–7 by an LLM judge (Mistral Small). The user's own prompt drives both how empathetic the reply is and how attached the user becomes, so we estimated the effect two independent ways: matching on prompt embeddings (greedy and Hungarian, 899 pairs), and a doubly robust learner with random-forest nuisance models controlling for the prompt (PCA-reduced embeddings), the model, time of day and the user. They agree: high-empathy replies raise attachment by 0.73 points (95% CI 0.62–0.85) by matching and 0.77 by the DR learner, and the effect varies widely between conversations (CATE standard deviation 0.9).
+*Python, EconML, Sentence Transformers, scikit-learn, SciPy, Mistral Small*
 
-**Cloud, Data & APIs**  
-<img src="https://img.shields.io/badge/Google%20Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white" alt="Google Cloud"> <img src="https://img.shields.io/badge/BigQuery-669DF6?style=flat-square&logo=googlebigquery&logoColor=white" alt="BigQuery"> <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL"> <img src="https://img.shields.io/badge/pgvector-336791?style=flat-square" alt="pgvector"> <img src="https://img.shields.io/badge/Apache%20Spark-E25A1C?style=flat-square&logo=apachespark&logoColor=white" alt="Apache Spark"> <img src="https://img.shields.io/badge/Hadoop-66CCFF?style=flat-square&logo=apachehadoop&logoColor=white" alt="Hadoop"> <img src="https://img.shields.io/badge/Domo-8B5CF6?style=flat-square&logo=domo&logoColor=white" alt="Domo">   <img src="https://img.shields.io/badge/REST%20APIs-4B5563?style=flat-square" alt="REST APIs"> <img src="https://img.shields.io/badge/MCP-7C3AED?style=flat-square" alt="MCP">
+### Course projects
+- **[Quadruped locomotion with domain randomization](https://github.com/MattiaSernia294330/quadruped-rl-locomotion)** (team of 4): PPO in MuJoCo with a shaped reward for reaching targets on slopes. Reaches a fixed target in 100% of test episodes, with fixed and with randomized limb masses; random targets only 24%. Earlier: REINFORCE, actor-critic and PPO with uniform domain randomization on Hopper ([code](https://github.com/salviromain/rl_mldl_25)).  
+  ![fixed target: 100% reached](https://img.shields.io/badge/fixed_target-100%25_reached-546E7A?style=flat-square)
+- **[Speaker age estimation](https://github.com/salviromain/Age-Estimation-Regression)** (with Mattia Sernia): 9.056 RMSE, ranked in the top 2 of 200 on the course leaderboard, with Ridge on degree-2 features from librosa (MFCCs, spectral features, speaking rate). Found that the "word count" feature counted English words only: 13% of samples showed zero words, 91% of them from Igbo speakers who were in fact talking.  
+  ![leaderboard: top 2 of 200](https://img.shields.io/badge/leaderboard-top_2_of_200-546E7A?style=flat-square)
+- **[Spectral clustering from scratch](https://github.com/salviromain/Spectral-Clustering)** (with Mattia Sernia): MATLAB app with k-NN graphs, normalized and unnormalized Laplacians, and our own inverse power method with deflation. ARI 1.00 on spirals where K-means gets −0.01; 0.77 vs 0.73 on Iris, because the normalized Laplacian separates the two close species.  
+  ![ARI on spirals: 1.00 vs −0.01 K-means](https://img.shields.io/badge/ARI_on_spirals-1.00_vs_%E2%88%920.01_K--means-546E7A?style=flat-square)
 
-**Development & Automation**  
-<img src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white" alt="Jupyter"> <img src="https://img.shields.io/badge/Apache%20Airflow-017CEE?style=flat-square&logo=apacheairflow&logoColor=white" alt="Apache Airflow"> <img src="https://img.shields.io/badge/Google%20Apps%20Script-4285F4?style=flat-square&logo=googleappsscript&logoColor=white" alt="Google Apps Script"> <img src="https://img.shields.io/badge/Scheduled%20GCP%20runs-4285F4?style=flat-square&logo=googlecloud&logoColor=white" alt="Scheduled GCP runs"> <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI"> <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker"> <img src="https://img.shields.io/badge/Cloud%20Run-4285F4?style=flat-square&logo=googlecloud&logoColor=white" alt="Cloud Run"> 
-<img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git">
-<img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions"> <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=white" alt="Linux"> 
-## 🤝 Connect
+---
 
-Open to Data Science and AI Engineering opportunities, applied research, and responsible AI.
+## Tools I've used in the work above
 
-[LinkedIn](https://www.linkedin.com/in/romain-salvi-dsml/) 
+**Languages:** Python, SQL, MATLAB
+**ML and stats:** scikit-learn, XGBoost, PyTorch, Transformers, TRL / PEFT (LoRA), EconML, randomization tests, bootstrap intervals
+**LLM systems:** Gemini (Vertex AI, ADK), Azure OpenAI, llama.cpp, pgvector retrieval, Text-to-SQL, LLM-judge evaluation
+**Data and infrastructure:** PostgreSQL, BigQuery, FastAPI, Docker, Cloud Run, GitHub Actions, MLflow, Linux `perf`
