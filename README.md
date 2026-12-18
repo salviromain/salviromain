@@ -8,8 +8,14 @@ Data scientist and AI engineer in Chicago. I build LLM systems that answer from 
 
 ## How I work
 
-I care about the last 15%: the edge cases, the failure modes and the evaluation, because that's where AI systems break. I use AI tools to move fast, but I can explain every decision in my code. Before building, I learn the data and the business so I ask the right questions.
+- **I care about the last 15%.** The edge cases, failure modes and evaluation are where AI systems break, so that's where I spend my attention: changing file names, date formats, year boundaries, holidays.
+- **I use AI to move fast, not to think for me.** I can explain every decision in my code, and I'd rather understand a system than just ship it.
+- **I test like a skeptic.** Before trusting a system, I try to break it: planted errors, held-out questions, and a comparison against the strongest baseline I can find.
+- **I learn the data and the business first.** I study the data and the process before building, and I come to meetings with specific questions so people's time is well spent.
+- **I explain things to the room I'm in.** Technical depth for engineers, outcomes and tradeoffs for managers.
+- **I own what I build.** From shadowing the users to the handoff documentation, I'm reliable whether I'm in the office or remote.
 
+  
 ## Outside of work
 
 Italian and French, based in Chicago. Former semi-pro soccer player and goalkeeper coach.
