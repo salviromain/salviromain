@@ -20,8 +20,8 @@ I build AI and data science tools for real-world problems. I’m pursuing dual m
 |---|---|
 | 🛒 **Retail analytics AI agent** | Most used agent across my company, Schnuck Markets  |
 | 🧾 **Ad proofing** | 100+ hours/week → ~5 hours/week · ~$4/week in API costs |
-| 🏙️ **Civic data assistant** | Answer correctness 84.4% → 100% on 87 eval questions · 15/15 held out · 4.1 s p95 · ~$0.003/question |
-| 📄 **Research** | Co-authored paper published in the AGI 2026 proceedings |
+| 🏙️ **Personal Chicago civic data assistant** | Answer correctness raised from 84.4% → 100% on 87 eval questions · 15/15 held out · 4.1 s p95 · ~$0.003/question |
+| 📄 **Research** | Co-authored paper published in AGI 2026 and Springer's LNAI |
 
 ## 🚀 Selected projects
 
