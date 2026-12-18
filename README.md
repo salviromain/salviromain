@@ -89,4 +89,4 @@ Interactive MATLAB app; normalized-Laplacian spectral clustering reached **0.77 
 
 Open to Data Science and AI Engineering opportunities, applied research, and responsible AI.
 
-[LinkedIn](https://www.linkedin.com/in/romain-salvi-dsml/) · [GitHub](https://github.com/salviromain)
+[LinkedIn](https://www.linkedin.com/in/romain-salvi-dsml/) 
