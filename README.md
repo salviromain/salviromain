@@ -1,9 +1,9 @@
 # Romain Salvi
 
-Data scientist and AI engineer in Chicago. I build LLM systems that answer from real data, and statistical models I test against the strongest baseline I can find.
+Data scientist and AI engineer in Chicago. I build LLM systems that answer from real data, and statistical models I test against the strongest baseline I can find. Open to data science and AI engineering roles.
 
-- **Now:** Data Science & Gen AI intern at Schnuck Markets (May–December 2026), shipping two production AI tools.
-- **Research:** M.S. thesis at Pirouette Software on hardware signals during LLM inference, with Prof. Ouri Wolfson. Published at AGI 2026 (Springer LNAI).
+- **AI Research Intern, Pirouette Software (2026):** M.S. thesis research on hardware signals during LLM inference, with Prof. Ouri Wolfson. Published at AGI 2026 (Springer LNAI).
+- **Data Science & Gen AI Intern, Schnuck Markets (May–December 2026):** built and shipped two production AI tools.
 - **Education:** M.S. Computer Science, University of Illinois Chicago, and M.S. Data Science & Engineering, Politecnico di Torino, both December 2026.
 
 [LinkedIn](https://www.linkedin.com/in/romain-salvi-dsml/) · [AGI 2026 paper](https://doi.org/10.1007/978-3-032-33195-3_18)
@@ -12,7 +12,7 @@ Data scientist and AI engineer in Chicago. I build LLM systems that answer from 
 
 ---
 
-## At Schnuck Markets (2026)
+## At Schnuck Markets (May–December 2026)
 
 I owned two production projects end to end: building, evaluation, demos, analyst training and guides. Code and data are company property, so this section has no links.
 
