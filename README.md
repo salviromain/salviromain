@@ -2,7 +2,7 @@
 
 Data scientist and AI engineer in Chicago. I build LLM systems that answer from real data, and statistical models I test against the strongest baseline I can find. Open to data science and AI engineering roles.
 
-- **AI Research Intern, Pirouette Software (2026):** M.S. thesis research on hardware signals during LLM inference, with Prof. Ouri Wolfson. Published at AGI 2026 (Springer LNAI).
+- **AI Research Intern, Pirouette Software (2026):** research on hardware signals during LLM inference, with Prof. Ouri Wolfson. Published at AGI 2026 (Springer LNAI).
 - **Data Science & Gen AI Intern, Schnuck Markets (May–December 2026):** built and shipped two production AI tools.
 - **Education:** M.S. Computer Science, University of Illinois Chicago, and M.S. Data Science & Engineering, Politecnico di Torino, both December 2026.
 
@@ -31,7 +31,7 @@ I owned two production projects end to end: building, evaluation, demos, analyst
 🟢 **POS exception agent (Asset Protection).** Analysts ask questions in plain English over billions of point-of-sale rows. I built the BigQuery views it queries and the read-only safeguards around it. In October 2026 it was the most-used agent on the company's Gemini Enterprise (18 monthly users, 219 sessions). It answers 40/40 of its evaluation questions after prompt changes for Asset Protection terms. I chose Gemini 2.5 Flash after comparing models on quality, latency and cost.
 *Python, Google ADK, Vertex AI, BigQuery, SQL, Domo, Sheets API*
 
-🟢 **Automated ad proofing (Marketing).** Checks the prices and sizes on promotional PDFs against the source pricing data, on scheduled runs. Marketing estimates proofing time fell from 100+ to about 5 hours a week, for about $4 a week in API costs. In testing it caught 33 of 33 planted price and size errors; adding the PDF's embedded text to the model's input improved detection of symbol errors.
+🟢 **Automated ad proofing (Marketing).** Checks the prices and sizes on promotional PDFs against the source pricing data, on scheduled runs. Marketing estimates proofing time fell from 100+ to about 5 hours a week, for about $4 a week in API costs. In testing it caught all 990 planted price and size errors; adding the PDF's embedded text to the model's input improved detection of symbol errors.
 *Python, Gemini 2.5, PyMuPDF, Pydantic, GCP scheduled jobs, Drive/Sheets/Chat APIs*
 
 ---
@@ -72,10 +72,10 @@ Match-outcome models for Europe's top five leagues, tested against the hardest b
 
 *Python, XGBoost, MLflow, Streamlit, uv · tests include leakage checks · [decision log](https://github.com/salviromain/soccer-market-model/blob/main/docs/decisions.md)*
 
-### 🔵 [Machine Correlates of Consciousness](https://github.com/salviromain/mccviahat) · Pirouette Software · M.S. thesis + AGI 2026 paper
-**Result: Llama 3.1 70B and 405B separate emotional from neutral text in a CPU power signal, after Holm correction over 66 tests · AGI 2026 paper + M.S. thesis**
+### 🔵 [Machine Correlates of Consciousness](https://github.com/salviromain/mccviahat) · Pirouette Software · AGI 2026 paper
+**Result: Llama 3.1 70B and 405B separate emotional from neutral text in a CPU power signal, after Holm correction over 66 tests · published at AGI 2026**
 
-Does the hardware running an LLM behave differently when the model reads emotional text? Thesis research at Pirouette Software, with Prof. Ouri Wolfson (UIC).
+Does the hardware running an LLM behave differently when the model reads emotional text? Research at Pirouette Software, with Prof. Ouri Wolfson (UIC).
 
 - **Setup:** Llama 3.1 8B, 70B and 405B (4-bit, llama.cpp in Docker) on reserved bare-metal CloudLab nodes, with hardware and kernel counters recorded by Linux `perf`. Emotional, neutral (matched for length in the model's own tokens) and copy-instruction control prompts, run in randomized rounds with a reboot between conditions so node, day and drift effects cancel. More than 15,000 inferences.
 - **Analysis:** each prompt split into reading and writing phases; within-round differences, sign-flip randomization tests, and a Holm correction over all 66 tests.
@@ -105,6 +105,6 @@ Observational causal study on WildChat: 144,439 user–model turn pairs, with th
 ## Tools I've used in the work above
 
 **Languages:** Python, SQL, MATLAB
-**ML and stats:** scikit-learn, XGBoost, PyTorch, Transformers, TRL / PEFT (LoRA), EconML, randomization tests, bootstrap intervals
+**ML and stats:** scikit-learn, XGBoost, LightGBM, PyTorch, Transformers, TRL / PEFT (LoRA), EconML, randomization tests, bootstrap intervals
 **LLM systems:** Gemini (Vertex AI, ADK), Azure OpenAI, llama.cpp, pgvector retrieval, Text-to-SQL, LLM-judge evaluation
-**Data and infrastructure:** PostgreSQL, BigQuery, FastAPI, Docker, Cloud Run, GitHub Actions, MLflow, Linux `perf`
+**Data and infrastructure:** PostgreSQL, BigQuery, FastAPI, Docker, Cloud Run, AWS (S3, Lambda, CloudFormation), GitHub Actions, MLflow, Linux `perf`
