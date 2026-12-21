@@ -50,6 +50,16 @@ Answers questions about Chicago from the city's data and law, with a citation fo
 
 *Python, FastAPI, PostgreSQL + pgvector, sqlglot, Gemini, Docker, Cloud Run, GitHub Actions · 199 tests · [build log](https://github.com/salviromain/chicago-civic-assistant/blob/main/docs/BUILD_LOG.md)*
 
+### 🟢 [Retail next-click recommender](https://github.com/salviromain/retail-next-click-recommender)
+**Result: 64.80% vs. 63.19% Hit@10 on 50,000 held-out shopping sessions (+1.61 percentage points)**
+
+Predicts the next product a shopper will view from the clicks already made in their visit. I audited 33 million YOOCHOOSE clicks, built a retrieval pipeline using earlier visits, and trained a LightGBM ranker to reorder the same candidates as the fusion baseline.
+
+- **Temporal evaluation:** I froze the ranker before opening the final test and checked that each retrieval snapshot used only completed past visits. On development data, removing product-to-product transitions caused the largest drop among the individual feature families.
+- **AWS serving:** I deployed the frozen model with private S3 and Lambda. All 20 development responses matched the local reference, median warm Lambda execution was 13.55 ms, and I verified teardown.
+
+*Python, LightGBM, S3, Lambda, CloudFormation · [model card](https://github.com/salviromain/retail-next-click-recommender/blob/main/docs/model-card.md) · [AWS demo results](https://github.com/salviromain/retail-next-click-recommender/blob/main/docs/aws-demo-results.md)*
+
 ### 🔵 [Can a model beat the football betting market?](https://github.com/salviromain/soccer-market-model)
 **Result: within 0.011 log loss of the betting market's closing line, on a locked test set opened once**
 
