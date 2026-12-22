@@ -26,7 +26,7 @@ I owned both products end to end, from the first stakeholder meeting to producti
 
 ## Projects
 
-### [AI Assistant for Chicago City Data and Laws (RAG + Text-to-SQL)](https://github.com/salviromain/chicago-civic-assistant)
+### [RAG and Text-to-SQL Assistant for Chicago City Data](https://github.com/salviromain/chicago-civic-assistant)
 **From 27% to 100% correct: what the same LLM gets right on its own vs. inside my system · 15/15 on a held-out set · live on Cloud Run**
 
 Ask about Chicago in plain English and get an answer with a citation for every claim. An LLM router sends each question to Text-to-SQL over city records (1.8M+ 311 requests, violations, permits), to retrieval over the Municipal Code and 2027 budget, or to both.
@@ -37,7 +37,7 @@ Ask about Chicago in plain English and get an answer with a citation for every c
 
 *Python, FastAPI, PostgreSQL + pgvector, Gemini, Docker, Cloud Run, GitHub Actions* · [code](https://github.com/salviromain/chicago-civic-assistant) · [build log](https://github.com/salviromain/chicago-civic-assistant/blob/main/docs/BUILD_LOG.md)
 
-### [E-commerce Product Recommendation System on AWS](https://github.com/salviromain/retail-next-click-recommender) · [try it live](https://za5m5dw7vhuesvbnqaaxnj5oby0cualw.lambda-url.us-east-1.on.aws/) (until Jan 21, 2027)
+### [E-commerce Product Recommender System](https://github.com/salviromain/retail-next-click-recommender) · [try it live](https://za5m5dw7vhuesvbnqaaxnj5oby0cualw.lambda-url.us-east-1.on.aws/) (until Jan 21, 2027)
 **A complete recommender system, from 33 million raw clicks to a live AWS service · 64.8% Hit@10 on 50,000 unseen sessions · 14 ms median warm run**
 
 Predicts the next product a shopper will view from the clicks already made in their visit.
@@ -56,7 +56,7 @@ I built the automated pipeline on bare-metal servers and ran the randomized expe
 
 *Python, llama.cpp, Docker, Linux `perf`* · [code](https://github.com/salviromain/mccviahat) · [Springer paper](https://doi.org/10.1007/978-3-032-33195-3_18)
 
-### [Soccer Match Prediction Model, Tested Against Betting Odds](https://github.com/salviromain/soccer-market-model)
+### [Soccer Match Prediction Model](https://github.com/salviromain/soccer-market-model)
 **Goes toe to toe with the sharpest forecasters in sports: within 0.011 log loss of the closing odds on 3,392 unseen matches**
 
 Match forecasts for Europe's top five leagues, tested against the hardest benchmark there is. I also traced the profit that simple betting strategies seem to show back to price gaps between bookmakers.
@@ -67,10 +67,10 @@ Match forecasts for Europe's top five leagues, tested against the hardest benchm
 *Python, XGBoost, MLflow, Streamlit* · [code](https://github.com/salviromain/soccer-market-model) · [decision log](https://github.com/salviromain/soccer-market-model/blob/main/docs/decisions.md)
 
 ### Course projects
-- **[Multi-Agent LLM Pipeline That Reduces Yes-Man Answers (Sycophancy)](https://github.com/salviromain/RLHF_sycophancy)** (with Andrea Bellocci): the model critiques and revises its own answers. GPT-4o judges preferred the revision 85% of the time with Mistral Small and 73% with Llama 3 8B. *PyTorch, LoRA, Azure OpenAI*
-- **[Causal Inference Study: Does Chatbot Empathy Increase User Attachment?](https://github.com/dangolofrancesco/llm-empathy-causal-study)** (with Francesco D'Angolo): causal study on 144,000+ chat turns. Empathetic replies raised attachment by 0.73 points on a 7-point scale (95% CI 0.62 to 0.85, matching estimate). *EconML, Sentence Transformers*
+- **[Multi-Agent LLM Self-Critique Pipeline](https://github.com/salviromain/RLHF_sycophancy)** (with Andrea Bellocci): the model critiques and revises its own answers. GPT-4o judges preferred the revision 85% of the time with Mistral Small and 73% with Llama 3 8B. *PyTorch, LoRA, Azure OpenAI*
+- **[Causal Study: Do Empathetic Chatbots Make Users More Emotionally Attached?](https://github.com/dangolofrancesco/llm-empathy-causal-study)** (with Francesco D'Angolo): causal study on 144,000+ chat turns. Empathetic replies raised attachment by 0.73 points on a 7-point scale (95% CI 0.62 to 0.85, matching estimate). *EconML, Sentence Transformers*
 - **[Machine Learning Model That Predicts Age from Voice Recordings](https://github.com/salviromain/Age-Estimation-Regression)** (with Mattia Sernia): top 1% of the class (top 2 of 200), with acoustic features I engineered from raw audio. *librosa, scikit-learn*
-- **[Spectral Clustering Algorithm Built from Scratch](https://github.com/salviromain/Spectral-Clustering)** (with Mattia Sernia): eigensolver written from the ground up; perfect score on spirals where K-means fails (ARI 1.00 vs. −0.01). *MATLAB*
+- **[Spectral Clustering Algorithm from Scratch](https://github.com/salviromain/Spectral-Clustering)** (with Mattia Sernia): eigensolver written from the ground up; perfect score on spirals where K-means fails (ARI 1.00 vs. −0.01). *MATLAB*
 
 ## Outside of work
 
