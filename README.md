@@ -16,17 +16,17 @@ Italian and French Data scientist and AI engineer in Chicago, open to full-time 
 
 I owned both products end to end, from the first stakeholder meeting to production, demos and analyst training. The code is company property, so there are no links.
 
-**Text-to-SQL agent: the company's most-used AI agent.** Analysts ask questions in plain English and get answers from billions of point-of-sale rows. It replaced a third-party platform, spread from Asset Protection to multiple teams, and scored 40/40 on real stakeholder questions. Data in 15 minutes instead of a day, at under a tenth of the cost.
+**AI Agent That Answers Sales Data Questions in Plain English (Text-to-SQL).** The company's most-used AI agent. Analysts ask questions in plain English and get answers from billions of point-of-sale rows. It replaced a third-party platform, spread from Asset Protection to multiple teams, and scored 40/40 on real stakeholder questions. Data in 15 minutes instead of a day, at under a tenth of the cost.
 *Python, Google ADK, Vertex AI, Gemini, BigQuery*
 
-**Automated ad proofing: 95% less manual work.** Checks about 4,500 advertised items a week against source pricing data before they reach print. It caught all 990 errors planted in testing, with 97.5% precision, for about $4 a week.
+**AI Pipeline That Finds Price and Size Errors in Weekly Ads.** 95% less manual work. Checks about 4,500 advertised items a week against source pricing data before they reach print. It caught all 990 errors planted in testing, with 97.5% precision, for about $4 a week.
 *Python, Gemini, Pydantic, GCP*
 
 ---
 
 ## Projects
 
-### [Chicago Civic Data Assistant](https://github.com/salviromain/chicago-civic-assistant)
+### [AI Assistant for Chicago City Data and Laws (RAG + Text-to-SQL)](https://github.com/salviromain/chicago-civic-assistant)
 **From 27% to 100% correct: what the same LLM gets right on its own vs. inside my system · 15/15 on a held-out set · live on Cloud Run**
 
 Ask about Chicago in plain English and get an answer with a citation for every claim. An LLM router sends each question to Text-to-SQL over city records (1.8M+ 311 requests, violations, permits), to retrieval over the Municipal Code and 2027 budget, or to both.
@@ -37,7 +37,7 @@ Ask about Chicago in plain English and get an answer with a citation for every c
 
 *Python, FastAPI, PostgreSQL + pgvector, Gemini, Docker, Cloud Run, GitHub Actions* · [code](https://github.com/salviromain/chicago-civic-assistant) · [build log](https://github.com/salviromain/chicago-civic-assistant/blob/main/docs/BUILD_LOG.md)
 
-### [Retail next-click recommender](https://github.com/salviromain/retail-next-click-recommender) · [try it live](https://za5m5dw7vhuesvbnqaaxnj5oby0cualw.lambda-url.us-east-1.on.aws/) (until Jan 21, 2027)
+### [E-commerce Product Recommendation System on AWS](https://github.com/salviromain/retail-next-click-recommender) · [try it live](https://za5m5dw7vhuesvbnqaaxnj5oby0cualw.lambda-url.us-east-1.on.aws/) (until Jan 21, 2027)
 **A complete recommender system, from 33 million raw clicks to a live AWS service · 64.8% Hit@10 on 50,000 unseen sessions · 14 ms median warm run**
 
 Predicts the next product a shopper will view from the clicks already made in their visit.
@@ -47,16 +47,16 @@ Predicts the next product a shopper will view from the clicks already made in th
 
 *Python, LightGBM, DuckDB, AWS (S3, Lambda, CloudFormation)* · [code](https://github.com/salviromain/retail-next-click-recommender) · [model card](https://github.com/salviromain/retail-next-click-recommender/blob/main/docs/model-card.md) · [AWS results](https://github.com/salviromain/retail-next-click-recommender/blob/main/docs/aws-demo-results.md)
 
-### [Machine Correlates of Consciousness](https://github.com/salviromain/mccviahat) · published at AGI 2026
+### [Published AI Research: How Emotional Text Affects an LLM's Hardware Signals](https://github.com/salviromain/mccviahat)
 **First-author, peer-reviewed paper (Springer LNAI), since scaled up to one of the largest open LLMs, Llama 3.1 405B · 15,000+ inferences**
 
-Does the hardware running an LLM behave differently when the model reads emotional text? In the 70B and 405B models, a CPU power signal separated emotional from neutral text on every machine, and the result held after correcting for 66 tests.
+Paper: *Discovering Machine Correlates of Consciousness* (AGI 2026). Does the hardware running an LLM behave differently when the model reads emotional text? In the 70B and 405B models, a CPU power signal separated emotional from neutral text on every machine, and the result held after correcting for 66 tests.
 
 I built the automated pipeline on bare-metal servers and ran the randomized experiments and the statistics. Research at Pirouette Software with Prof. Ouri Wolfson (UIC).
 
 *Python, llama.cpp, Docker, Linux `perf`* · [code](https://github.com/salviromain/mccviahat) · [Springer paper](https://doi.org/10.1007/978-3-032-33195-3_18)
 
-### [Can a model beat the football betting market?](https://github.com/salviromain/soccer-market-model)
+### [Soccer Match Prediction Model, Tested Against Betting Odds](https://github.com/salviromain/soccer-market-model)
 **Goes toe to toe with the sharpest forecasters in sports: within 0.011 log loss of the closing odds on 3,392 unseen matches**
 
 Match forecasts for Europe's top five leagues, tested against the hardest benchmark there is. I also traced the profit that simple betting strategies seem to show back to price gaps between bookmakers.
@@ -67,10 +67,10 @@ Match forecasts for Europe's top five leagues, tested against the hardest benchm
 *Python, XGBoost, MLflow, Streamlit* · [code](https://github.com/salviromain/soccer-market-model) · [decision log](https://github.com/salviromain/soccer-market-model/blob/main/docs/decisions.md)
 
 ### Course projects
-- **[Reducing sycophancy in LLMs](https://github.com/salviromain/RLHF_sycophancy)** (with Andrea Bellocci): the model critiques and revises its own answers. GPT-4o judges preferred the revision 85% of the time with Mistral Small and 73% with Llama 3 8B. *PyTorch, LoRA, Azure OpenAI*
-- **[Does empathetic AI cause user attachment?](https://github.com/dangolofrancesco/llm-empathy-causal-study)** (with Francesco D'Angolo): causal study on 144,000+ chat turns. Empathetic replies raised attachment by about 0.75 points on a 7-point scale, and two independent estimators agree. *EconML, Sentence Transformers*
-- **[Speaker age estimation](https://github.com/salviromain/Age-Estimation-Regression)** (with Mattia Sernia): top 1% of the class (top 2 of 200) at predicting age from voice recordings. *librosa, scikit-learn*
-- **[Spectral clustering from scratch](https://github.com/salviromain/Spectral-Clustering)** (with Mattia Sernia): eigensolver written from the ground up; perfect score on spirals where K-means fails (ARI 1.00 vs. −0.01). *MATLAB*
+- **[Multi-Agent LLM Pipeline That Reduces Yes-Man Answers (Sycophancy)](https://github.com/salviromain/RLHF_sycophancy)** (with Andrea Bellocci): the model critiques and revises its own answers. GPT-4o judges preferred the revision 85% of the time with Mistral Small and 73% with Llama 3 8B. *PyTorch, LoRA, Azure OpenAI*
+- **[Causal Inference Study: Does Chatbot Empathy Increase User Attachment?](https://github.com/dangolofrancesco/llm-empathy-causal-study)** (with Francesco D'Angolo): causal study on 144,000+ chat turns. Empathetic replies raised attachment by 0.73 points on a 7-point scale (95% CI 0.62 to 0.85, matching estimate). *EconML, Sentence Transformers*
+- **[Machine Learning Model That Predicts Age from Voice Recordings](https://github.com/salviromain/Age-Estimation-Regression)** (with Mattia Sernia): top 1% of the class (top 2 of 200), with acoustic features I engineered from raw audio. *librosa, scikit-learn*
+- **[Spectral Clustering Algorithm Built from Scratch](https://github.com/salviromain/Spectral-Clustering)** (with Mattia Sernia): eigensolver written from the ground up; perfect score on spirals where K-means fails (ARI 1.00 vs. −0.01). *MATLAB*
 
 ## Outside of work
 
