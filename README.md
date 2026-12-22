@@ -55,7 +55,7 @@ Predicts the next product a shopper will view from the clicks already made in th
 ### 🔵 [Machine Correlates of Consciousness](https://github.com/salviromain/mccviahat) · published at AGI 2026
 **15,000+ inferences on Llama 3.1 models up to 405B · peer-reviewed paper in Springer LNAI**
 
-Does the hardware running an LLM behave differently when the model reads emotional text? In the 70B and 405B models, a CPU power signal separated emotional from neutral text on every machine, and the result held after correcting for 66 tests. Vocabulary and topic could still explain it, so shuffled-word controls come next.
+Does the hardware running an LLM behave differently when the model reads emotional text? In the 70B and 405B models, a CPU power signal separated emotional from neutral text on every machine, and the result held after correcting for 66 tests.
 
 I built the automated pipeline on bare-metal servers and ran the randomized experiments and the statistics. Research at Pirouette Software with Prof. Ouri Wolfson (UIC).
 
@@ -64,7 +64,7 @@ I built the automated pipeline on bare-metal servers and ran the randomized expe
 ### 🔵 [Can a model beat the football betting market?](https://github.com/salviromain/soccer-market-model)
 **Within 0.011 log loss of the closing odds, on 3,392 matches the model had never seen**
 
-Match forecasts for Europe's top five leagues, tested against the hardest benchmark there is. The model comes close but doesn't beat the market, and I showed that the apparent betting profit came from price gaps between bookmakers, not from forecasting.
+Match forecasts for Europe's top five leagues, tested against the hardest benchmark there is. I also traced the profit that simple betting strategies seem to show back to price gaps between bookmakers.
 
 - **Models:** Dixon-Coles and XGBoost, blended, plus 20,000 simulated seasons for title and relegation odds.
 - **Built so I couldn't fool myself:** the test set was opened once, the betting rule was fixed beforehand, and automated tests check for data leakage.
@@ -72,7 +72,7 @@ Match forecasts for Europe's top five leagues, tested against the hardest benchm
 *Python, XGBoost, MLflow, Streamlit*
 
 ### ⚪ Course projects
-- **[Reducing sycophancy in LLMs](https://github.com/salviromain/RLHF_sycophancy)** (with Andrea Bellocci): the model critiques and revises its own answers. GPT-4o judges preferred the revision 85% of the time with Mistral Small and 73% with Llama 3 8B; a weaker model, Mistral 7B, didn't benefit. *PyTorch, LoRA, Azure OpenAI*
+- **[Reducing sycophancy in LLMs](https://github.com/salviromain/RLHF_sycophancy)** (with Andrea Bellocci): the model critiques and revises its own answers. GPT-4o judges preferred the revision 85% of the time with Mistral Small and 73% with Llama 3 8B. *PyTorch, LoRA, Azure OpenAI*
 - **[Does empathetic AI cause user attachment?](https://github.com/dangolofrancesco/llm-empathy-causal-study)** (with Francesco D'Angolo): causal study on 144,000+ chat turns. Empathetic replies raised attachment by about 0.75 points on a 7-point scale, and two independent estimators agree. *EconML, Sentence Transformers*
 - **[Speaker age estimation](https://github.com/salviromain/Age-Estimation-Regression)** (with Mattia Sernia): top 2 of 200 students at predicting age from voice recordings. *librosa, scikit-learn*
 - **[Spectral clustering from scratch](https://github.com/salviromain/Spectral-Clustering)** (with Mattia Sernia): own eigensolver; perfect score on spirals where K-means fails (ARI 1.00 vs. −0.01). *MATLAB*
