@@ -1,6 +1,5 @@
 # Romain Salvi
-
-**I build AI that people actually use, and I prove it works.** Data scientist and AI engineer in Chicago, open to full-time data science and AI engineering roles.
+Italian and French Data scientist and AI engineer in Chicago, open to full-time data science and AI engineering roles.
 
 - **Built the [most-used AI agent](#in-production-at-schnuck-markets-maydecember-2026) at a major Midwest grocery retailer**, turning a 1-day wait for data into 15 minutes and cutting query cost by 90%+.
 - **Cut 100+ hours of manual work a week to about 5** with an LLM pipeline that costs about $4 a week to run.
