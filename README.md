@@ -4,12 +4,12 @@
 
 - **Built the [most-used AI agent](#in-production-at-schnuck-markets-maydecember-2026) at a major Midwest grocery retailer**, turning a 1-day wait for data into 15 minutes and cutting query cost by 90%+.
 - **Cut 100+ hours of manual work a week to about 5** with an LLM pipeline that costs about $4 a week to run.
-- **First author of a [peer-reviewed AI paper](https://doi.org/10.1007/978-3-032-33195-3_18)** (AGI 2026, Springer; [free on arXiv](https://arxiv.org/abs/2608.28824)), with experiments on Llama 3.1 models up to 405B.
+- **First author of a [peer-reviewed AI paper](https://doi.org/10.1007/978-3-032-33195-3_18)** (AGI 2026, Springer), then scaled the research up to Llama 3.1 405B.
 - **Identified $350K in cost-reduction opportunities** with XGBoost cost models for Stellantis EV parts.
 - **Shipped a [recommender you can try live](https://za5m5dw7vhuesvbnqaaxnj5oby0cualw.lambda-url.us-east-1.on.aws/)** and a [Chicago data assistant](https://github.com/salviromain/chicago-civic-assistant) that cites every answer.
 - **Two master's degrees:** Computer Science (University of Illinois Chicago) and Data Science & Engineering (Politecnico di Torino, 110/110 cum laude).
 
-[LinkedIn](https://www.linkedin.com/in/romain-salvi-dsml/) · [AGI 2026 paper](https://doi.org/10.1007/978-3-032-33195-3_18) · [arXiv](https://arxiv.org/abs/2608.28824)
+[LinkedIn](https://www.linkedin.com/in/romain-salvi-dsml/) · [AGI 2026 paper (Springer)](https://doi.org/10.1007/978-3-032-33195-3_18)
 
 ---
 
@@ -49,13 +49,13 @@ Predicts the next product a shopper will view from the clicks already made in th
 *Python, LightGBM, DuckDB, AWS (S3, Lambda, CloudFormation)* · [code](https://github.com/salviromain/retail-next-click-recommender) · [model card](https://github.com/salviromain/retail-next-click-recommender/blob/main/docs/model-card.md) · [AWS results](https://github.com/salviromain/retail-next-click-recommender/blob/main/docs/aws-demo-results.md)
 
 ### [Machine Correlates of Consciousness](https://github.com/salviromain/mccviahat) · published at AGI 2026
-**First-author, peer-reviewed research on one of the largest open LLMs, Llama 3.1 405B · 15,000+ inferences · Springer LNAI**
+**First-author, peer-reviewed paper (Springer LNAI), since scaled up to one of the largest open LLMs, Llama 3.1 405B · 15,000+ inferences**
 
 Does the hardware running an LLM behave differently when the model reads emotional text? In the 70B and 405B models, a CPU power signal separated emotional from neutral text on every machine, and the result held after correcting for 66 tests.
 
 I built the automated pipeline on bare-metal servers and ran the randomized experiments and the statistics. Research at Pirouette Software with Prof. Ouri Wolfson (UIC).
 
-*Python, llama.cpp, Docker, Linux `perf`* · [code](https://github.com/salviromain/mccviahat) · [paper](https://doi.org/10.1007/978-3-032-33195-3_18) · [arXiv](https://arxiv.org/abs/2608.28824)
+*Python, llama.cpp, Docker, Linux `perf`* · [code](https://github.com/salviromain/mccviahat) · [Springer paper](https://doi.org/10.1007/978-3-032-33195-3_18)
 
 ### [Can a model beat the football betting market?](https://github.com/salviromain/soccer-market-model)
 **Goes toe to toe with the sharpest forecasters in sports: within 0.011 log loss of the closing odds on 3,392 unseen matches**
