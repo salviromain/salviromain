@@ -1,15 +1,12 @@
 # Romain Salvi
 
-Data scientist and AI engineer in Chicago. I build LLM systems that answer from real data, and statistical models I test against the strongest baseline I can find. Open to data science and AI engineering roles.
+**I build AI that people actually use, and I prove it works.** Data scientist and AI engineer in Chicago, open to full-time data science and AI engineering roles.
 
-- **AI Research Intern, Pirouette Software (2026):** research on hardware signals during LLM inference, with Prof. Ouri Wolfson. Published at AGI 2026 (Springer LNAI).
-- **Data Science & Gen AI Intern, Schnuck Markets (May–December 2026):** built and shipped two production AI tools.
-- **Education:** M.S. Computer Science, University of Illinois Chicago, and M.S. Data Science & Engineering, Politecnico di Torino, both December 2026.
-
-  
-## Outside of work
-
-Italian and French, based in Chicago. Former semi-pro soccer player and goalkeeper coach.
+- 🚀 **Built the most-used AI agent at a major Midwest grocery retailer**, turning a 1-day wait for data into 15 minutes and cutting query cost by 90%+.
+- ⏱️ **Cut 100+ hours of manual work a week to about 5** with an LLM pipeline that costs about $4 a week to run.
+- 📄 **First author of a peer-reviewed AI paper** (AGI 2026, Springer), with experiments on Llama 3.1 models up to 405B.
+- 💰 **Identified $350K in cost-reduction opportunities** with XGBoost cost models for Stellantis EV parts.
+- 🎓 **Two master's degrees:** Computer Science (University of Illinois Chicago) and Data Science & Engineering (Politecnico di Torino, 110/110 cum laude).
 
 [LinkedIn](https://www.linkedin.com/in/romain-salvi-dsml/) · [AGI 2026 paper](https://doi.org/10.1007/978-3-032-33195-3_18)
 
@@ -17,14 +14,14 @@ Italian and French, based in Chicago. Former semi-pro soccer player and goalkeep
 
 ---
 
-## At Schnuck Markets (May–December 2026)
+## In production at Schnuck Markets (May–December 2026)
 
-I owned two production AI projects end to end, from requirements to analyst training. The code is company property, so there are no links.
+I owned both products end to end, from the first stakeholder meeting to production, demos and analyst training. The code is company property, so there are no links.
 
-🟢 **Text-to-SQL agent (Asset Protection).** **The company's most-used AI agent in October 2026.** Analysts ask questions in plain English over billions of point-of-sale rows. Cut the wait for data from 1 day to 15 minutes and query cost by 90%+, and answered 40/40 evaluation questions.
+🟢 **Text-to-SQL agent: the company's most-used AI agent.** Analysts ask questions in plain English and get answers from billions of point-of-sale rows. It replaced a third-party platform, spread from Asset Protection to multiple teams, and scored 40/40 on real stakeholder questions. Data in 15 minutes instead of a day, at under a tenth of the cost.
 *Python, Google ADK, Vertex AI, Gemini, BigQuery*
 
-🟢 **Automated ad proofing (Marketing).** **Cut proofing from 100+ hours a week to about 5, for about $4 a week.** Checks prices and sizes on promotional PDFs against source pricing data. Caught all 990 errors planted in testing.
+🟢 **Automated ad proofing: 95% less manual work.** Checks about 4,500 advertised items a week against source pricing data before they reach print. It caught all 990 errors planted in testing, with 97.5% precision, for about $4 a week.
 *Python, Gemini, Pydantic, GCP*
 
 ---
@@ -32,7 +29,7 @@ I owned two production AI projects end to end, from requirements to analyst trai
 ## Projects
 
 ### 🟢 [Chicago Civic Data Assistant](https://github.com/salviromain/chicago-civic-assistant)
-**100% correct on 87 test questions, vs. 27% for the same LLM without the data · 15/15 on a held-out set · live on Cloud Run**
+**From 27% to 100% correct: what the same LLM gets right on its own vs. inside my system · 15/15 on a held-out set · live on Cloud Run**
 
 Ask about Chicago in plain English and get an answer with a citation for every claim. An LLM router sends each question to Text-to-SQL over city records (1.8M+ 311 requests, violations, permits), to retrieval over the Municipal Code and 2027 budget, or to both.
 
@@ -43,7 +40,7 @@ Ask about Chicago in plain English and get an answer with a citation for every c
 *Python, FastAPI, PostgreSQL + pgvector, Gemini, Docker, Cloud Run, GitHub Actions*
 
 ### 🟢 [Retail next-click recommender](https://github.com/salviromain/retail-next-click-recommender) · [try it live](https://za5m5dw7vhuesvbnqaaxnj5oby0cualw.lambda-url.us-east-1.on.aws/) (until Jan 21, 2027)
-**64.8% Hit@10 on 50,000 held-out shopping sessions · built from 33 million clicks · 14 ms median warm run on AWS Lambda**
+**A complete recommender system, from 33 million raw clicks to a live AWS service · 64.8% Hit@10 on 50,000 unseen sessions · 14 ms median warm run**
 
 Predicts the next product a shopper will view from the clicks already made in their visit.
 
@@ -53,7 +50,7 @@ Predicts the next product a shopper will view from the clicks already made in th
 *Python, LightGBM, DuckDB, AWS (S3, Lambda, CloudFormation) · [model card](https://github.com/salviromain/retail-next-click-recommender/blob/main/docs/model-card.md)*
 
 ### 🔵 [Machine Correlates of Consciousness](https://github.com/salviromain/mccviahat) · published at AGI 2026
-**15,000+ inferences on Llama 3.1 models up to 405B · peer-reviewed paper in Springer LNAI**
+**First-author, peer-reviewed research on one of the largest open LLMs, Llama 3.1 405B · 15,000+ inferences · Springer LNAI**
 
 Does the hardware running an LLM behave differently when the model reads emotional text? In the 70B and 405B models, a CPU power signal separated emotional from neutral text on every machine, and the result held after correcting for 66 tests.
 
@@ -62,7 +59,7 @@ I built the automated pipeline on bare-metal servers and ran the randomized expe
 *Python, llama.cpp, Docker, Linux `perf` · [paper](https://doi.org/10.1007/978-3-032-33195-3_18) · [arXiv](https://arxiv.org/abs/2608.28824)*
 
 ### 🔵 [Can a model beat the football betting market?](https://github.com/salviromain/soccer-market-model)
-**Within 0.011 log loss of the closing odds, on 3,392 matches the model had never seen**
+**Goes toe to toe with the sharpest forecasters in sports: within 0.011 log loss of the closing odds on 3,392 unseen matches**
 
 Match forecasts for Europe's top five leagues, tested against the hardest benchmark there is. I also traced the profit that simple betting strategies seem to show back to price gaps between bookmakers.
 
@@ -74,14 +71,18 @@ Match forecasts for Europe's top five leagues, tested against the hardest benchm
 ### ⚪ Course projects
 - **[Reducing sycophancy in LLMs](https://github.com/salviromain/RLHF_sycophancy)** (with Andrea Bellocci): the model critiques and revises its own answers. GPT-4o judges preferred the revision 85% of the time with Mistral Small and 73% with Llama 3 8B. *PyTorch, LoRA, Azure OpenAI*
 - **[Does empathetic AI cause user attachment?](https://github.com/dangolofrancesco/llm-empathy-causal-study)** (with Francesco D'Angolo): causal study on 144,000+ chat turns. Empathetic replies raised attachment by about 0.75 points on a 7-point scale, and two independent estimators agree. *EconML, Sentence Transformers*
-- **[Speaker age estimation](https://github.com/salviromain/Age-Estimation-Regression)** (with Mattia Sernia): top 2 of 200 students at predicting age from voice recordings. *librosa, scikit-learn*
-- **[Spectral clustering from scratch](https://github.com/salviromain/Spectral-Clustering)** (with Mattia Sernia): own eigensolver; perfect score on spirals where K-means fails (ARI 1.00 vs. −0.01). *MATLAB*
+- **[Speaker age estimation](https://github.com/salviromain/Age-Estimation-Regression)** (with Mattia Sernia): top 1% of the class (top 2 of 200) at predicting age from voice recordings. *librosa, scikit-learn*
+- **[Spectral clustering from scratch](https://github.com/salviromain/Spectral-Clustering)** (with Mattia Sernia): eigensolver written from the ground up; perfect score on spirals where K-means fails (ARI 1.00 vs. −0.01). *MATLAB*
+
+## Outside of work
+
+Fluent in English, French and Italian. Former semi-pro soccer player and goalkeeper coach.
 
 ---
 
-## Tools I've used in the work above
+## Tools I work with
 
 **Languages:** Python, SQL, MATLAB
 **ML and stats:** scikit-learn, XGBoost, LightGBM, PyTorch, Transformers, TRL / PEFT (LoRA), EconML, randomization tests, bootstrap intervals
 **LLM systems:** Gemini (Vertex AI, ADK), Azure OpenAI, llama.cpp, pgvector retrieval, Text-to-SQL, LLM-judge evaluation
-**Data and infrastructure:** PostgreSQL, BigQuery, FastAPI, Docker, Cloud Run, AWS (S3, Lambda, CloudFormation), GitHub Actions, MLflow, Linux `perf`
+**Data and infrastructure:** PostgreSQL, BigQuery, Airflow, PySpark, FastAPI, Docker, Cloud Run, AWS (S3, Lambda, CloudFormation), GitHub Actions, MLflow, Linux `perf`
