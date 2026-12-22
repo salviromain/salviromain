@@ -51,6 +51,9 @@ Answers questions about Chicago from the city's data and law, with a citation fo
 *Python, FastAPI, PostgreSQL + pgvector, sqlglot, Gemini, Docker, Cloud Run, GitHub Actions · 199 tests · [build log](https://github.com/salviromain/chicago-civic-assistant/blob/main/docs/BUILD_LOG.md)*
 
 ### 🟢 [Retail next-click recommender](https://github.com/salviromain/retail-next-click-recommender)
+
+**[Try the live recommender](https://za5m5dw7vhuesvbnqaaxnj5oby0cualw.lambda-url.us-east-1.on.aws/)** · Scheduled through Jan 21, 2027 (UTC)
+
 **Result: 64.80% vs. 63.19% Hit@10 on 50,000 held-out shopping sessions (+1.61 percentage points)**
 
 Predicts the next product a shopper will view from the clicks already made in their visit. I audited 33 million YOOCHOOSE clicks, built a retrieval pipeline using earlier visits, and trained a LightGBM ranker to reorder the same candidates as the fusion baseline.
