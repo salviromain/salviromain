@@ -1,8 +1,8 @@
 # Romain Salvi
 Italian and French Data scientist and AI engineer in Chicago, open to full-time data science and AI engineering roles.
 
-- **Built the [most-used AI agent](#in-production-at-schnuck-markets-maydecember-2026) at a major Midwest grocery retailer**, turning a 1-day wait for data into 15 minutes and cutting query cost by 90%+.
-- **Cut 100+ hours of manual work a week to about 5** with an LLM pipeline that costs about $4 a week to run.
+- **Built the [most-used AI agent](#in-production-at-schnuck-markets-maydecember-2026) at Schnucks, a major Midwest grocery retailer**, turning a 1-day wait for data into 15 minutes refreshes and cutting query cost by 90%+.
+- **Cut 100+ hours of manual proofing work a week to about 5** with an automated LLM pipeline that costs about $4 a week to run.
 - **First author of a [peer-reviewed AI paper](https://doi.org/10.1007/978-3-032-33195-3_18)** (AGI 2026, Springer), then scaled the research up to Llama 3.1 405B.
 - **Identified $350K in cost-reduction opportunities** with XGBoost cost models for Stellantis EV parts.
 - **Shipped a [recommender you can try live](https://za5m5dw7vhuesvbnqaaxnj5oby0cualw.lambda-url.us-east-1.on.aws/)** and a [Chicago data assistant](https://github.com/salviromain/chicago-civic-assistant) that cites every answer.
