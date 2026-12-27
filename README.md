@@ -29,13 +29,13 @@ I owned both products end to end, from the first stakeholder meeting to producti
 ### [RAG and Text-to-SQL Assistant for Chicago City Data](https://github.com/salviromain/chicago-civic-assistant)
 **From 27% to 100% correct: what the same LLM gets right on its own vs. inside my system · 15/15 on a held-out set · live on Cloud Run**
 
-Ask about Chicago in plain English and get an answer with a citation for every claim. An LLM router sends each question to Text-to-SQL over city records (1.8M+ 311 requests, violations, permits), to retrieval over the Municipal Code and 2027 budget, or to both.
+Ask about Chicago in plain English and get an answer with a citation for every claim. An LLM router, run as a LangGraph graph, sends each question to Text-to-SQL over city records (1.8M+ 311 requests, violations, permits), to retrieval over the Municipal Code and 2027 budget, or to both at once.
 
 - **Accurate:** I turned the model's recurring SQL mistakes into [checks in code](https://github.com/salviromain/chicago-civic-assistant/blob/main/app/sql_review.py), raising SQL accuracy from 79% to 98%.
 - **Safe:** generated SQL is parsed, restricted and run read-only. All 32 hostile test queries were refused, and an answer without a valid source becomes a refusal.
-- **Fast and cheap:** 2.3 s median response, about $0.003 a question, with 199 tests and an evaluation gate in CI.
+- **Fast and cheap:** 2.3 s median response, about $0.003 a question, with 203 tests and an evaluation gate in CI.
 
-*Python, FastAPI, PostgreSQL + pgvector, Gemini, Docker, Cloud Run, GitHub Actions* · [code](https://github.com/salviromain/chicago-civic-assistant) · [build log](https://github.com/salviromain/chicago-civic-assistant/blob/main/docs/BUILD_LOG.md)
+*Python, LangGraph, FastAPI, PostgreSQL + pgvector, Gemini, Docker, Cloud Run, GitHub Actions* · [code](https://github.com/salviromain/chicago-civic-assistant) · [build log](https://github.com/salviromain/chicago-civic-assistant/blob/main/docs/BUILD_LOG.md)
 
 ### [E-commerce Product Recommender System](https://github.com/salviromain/retail-next-click-recommender) · [try it live](https://za5m5dw7vhuesvbnqaaxnj5oby0cualw.lambda-url.us-east-1.on.aws/) (until Jan 21, 2027)
 **A complete recommender system, from 33 million raw clicks to a live AWS service · 64.8% Hit@10 on 50,000 unseen sessions · 14 ms median warm run**
@@ -82,5 +82,5 @@ Fluent in English, French and Italian. Former semi-pro soccer player and goalkee
 
 **Languages:** Python, SQL, MATLAB
 **ML and stats:** scikit-learn, XGBoost, LightGBM, PyTorch, Transformers, TRL / PEFT (LoRA), EconML, randomization tests, bootstrap intervals
-**LLM systems:** Gemini (Vertex AI, ADK), Azure OpenAI, llama.cpp, pgvector retrieval, Text-to-SQL, LLM-judge evaluation
+**LLM systems:** LangGraph, Gemini (Vertex AI, ADK), Azure OpenAI, llama.cpp, pgvector retrieval, Text-to-SQL, LLM-judge evaluation
 **Data and infrastructure:** PostgreSQL, BigQuery, Airflow, PySpark, FastAPI, Docker, Cloud Run, AWS (S3, Lambda, CloudFormation), GitHub Actions, MLflow, Linux `perf`
