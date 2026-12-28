@@ -1,4 +1,7 @@
 # Romain Salvi
+
+**[Try my retail recommender live](https://za5m5dw7vhuesvbnqaaxnj5oby0cualw.lambda-url.us-east-1.on.aws/)** · [View the project on GitHub](https://github.com/salviromain/retail-next-click-recommender)
+
 Italian and French Data scientist and AI engineer in Chicago, open to full-time data science and AI engineering roles.
 
 - **Built the [most-used AI agent](#in-production-at-schnuck-markets-maydecember-2026) at Schnucks, a major Midwest grocery retailer**, turning a 1-day wait for data into 15 minutes refreshes and cutting query cost by 90%+.
