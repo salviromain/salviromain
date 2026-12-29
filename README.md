@@ -43,7 +43,7 @@ Ask about Chicago in plain English and get an answer with a citation for every c
 
 *Python, LangGraph, FastAPI, PostgreSQL + pgvector, Gemini, Docker, Cloud Run, GitHub Actions* · [code](https://github.com/salviromain/chicago-civic-assistant) · [build log](https://github.com/salviromain/chicago-civic-assistant/blob/main/docs/BUILD_LOG.md)
 
-![Chicago Civic Data Assistant answering a heating question with citations to city records and the Municipal Code](assets/chicago-civic-assistant.webp)
+<a href="assets/chicago-civic-assistant.webp"><img src="assets/chicago-civic-assistant.webp" alt="Chicago Civic Data Assistant answering a heating question with citations to city records and the Municipal Code" width="300"></a>
 
 ### [E-commerce Product Recommender System](https://github.com/salviromain/retail-next-click-recommender) · [try it live](https://za5m5dw7vhuesvbnqaaxnj5oby0cualw.lambda-url.us-east-1.on.aws/) (until Jan 21, 2027)
 **A complete recommender system, from 33 million raw clicks to a live AWS service · 64.8% Hit@10 on 50,000 unseen sessions · 14 ms median warm run**
@@ -55,7 +55,7 @@ Predicts the next product a shopper will view from the clicks already made in th
 
 *Python, LightGBM, DuckDB, AWS (S3, Lambda, CloudFormation)* · [code](https://github.com/salviromain/retail-next-click-recommender) · [model card](https://github.com/salviromain/retail-next-click-recommender/blob/main/docs/model-card.md) · [AWS results](https://github.com/salviromain/retail-next-click-recommender/blob/main/docs/aws-demo-results.md)
 
-![Retail recommender showing five ranked next-click predictions for a visit with two items](assets/retail-recommender.webp)
+<a href="assets/retail-recommender.webp"><img src="assets/retail-recommender.webp" alt="Retail recommender showing five ranked next-click predictions for a visit with two items" width="460"></a>
 
 ### [Published AI Research: How Emotional Text Affects an LLM's Hardware Signals](https://github.com/salviromain/mccviahat)
 **First-author, peer-reviewed paper (Springer LNAI), since scaled up to one of the largest open LLMs, Llama 3.1 405B · 15,000+ inferences**
