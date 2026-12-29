@@ -39,7 +39,7 @@ Ask about Chicago in plain English and get an answer with a citation for every c
 
 *Python, LangGraph, FastAPI, PostgreSQL + pgvector, Gemini, Docker, Cloud Run, GitHub Actions* · [code](https://github.com/salviromain/chicago-civic-assistant) 
 
-<a href="https://civic-api-408605137306.us-east5.run.app/"><img src="assets/chicago-civic-assistant.webp" alt="Chicago Civic Data Assistant answering a heating question with citations to city records and the Municipal Code" width="600"></a>
+<a href="https://civic-api-408605137306.us-east5.run.app/"><img src="https://raw.githubusercontent.com/salviromain/salviromain/b8c8780/assets/chicago-civic-assistant.webp" alt="Chicago Civic Data Assistant answering a heating question with citations to city records and the Municipal Code" width="600"></a>
 
 ### [E-commerce Product Recommender System](https://github.com/salviromain/retail-next-click-recommender) · [try it live](https://za5m5dw7vhuesvbnqaaxnj5oby0cualw.lambda-url.us-east-1.on.aws/) (until Jan 21, 2027)
 **A complete recommender system, from 33 million raw clicks to a live AWS service · 64.8% Hit@10 on 50,000 unseen sessions · 14 ms median warm run**
