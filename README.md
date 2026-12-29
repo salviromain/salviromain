@@ -2,6 +2,8 @@
 
 **[Try my retail recommender live](https://za5m5dw7vhuesvbnqaaxnj5oby0cualw.lambda-url.us-east-1.on.aws/)** · [View the project on GitHub](https://github.com/salviromain/retail-next-click-recommender)
 
+**[Try the Chicago data assistant live](https://civic-api-408605137306.us-east5.run.app/)** · No API key required
+
 Italian and French Data scientist and AI engineer in Chicago, open to full-time data science and AI engineering roles.
 
 - **Built the [most-used AI agent](#in-production-at-schnuck-markets-maydecember-2026) at Schnucks, a major Midwest grocery retailer**, turning a 1-day wait for data into 15 minutes refreshes and cutting query cost by 90%+.
@@ -29,14 +31,15 @@ I owned both products end to end, from the first stakeholder meeting to producti
 
 ## Projects
 
-### [RAG and Text-to-SQL Assistant for Chicago City Data](https://github.com/salviromain/chicago-civic-assistant)
+### [RAG and Text-to-SQL Assistant for Chicago City Data](https://github.com/salviromain/chicago-civic-assistant) · [try it live](https://civic-api-408605137306.us-east5.run.app/)
 **From 27% to 100% correct: what the same LLM gets right on its own vs. inside my system · 15/15 on a held-out set · live on Cloud Run**
 
 Ask about Chicago in plain English and get an answer with a citation for every claim. An LLM router, run as a LangGraph graph, sends each question to Text-to-SQL over city records (1.8M+ 311 requests, violations, permits), to retrieval over the Municipal Code and 2027 budget, or to both at once.
 
 - **Accurate:** I turned the model's recurring SQL mistakes into [checks in code](https://github.com/salviromain/chicago-civic-assistant/blob/main/app/sql_review.py), raising SQL accuracy from 79% to 98%.
 - **Safe:** generated SQL is parsed, restricted and run read-only. All 32 hostile test queries were refused, and an answer without a valid source becomes a refusal.
-- **Fast and cheap:** 2.3 s median response, about $0.003 a question, with 203 tests and an evaluation gate in CI.
+- **Live demo:** Open a saved example for an immediate cited answer, or complete a bot check and ask your own question. No account or API key required.
+- **Performance:** 2.3 s median in the paid-tier evaluation, about $0.003 per question, with 209 tests and an evaluation gate in CI.
 
 *Python, LangGraph, FastAPI, PostgreSQL + pgvector, Gemini, Docker, Cloud Run, GitHub Actions* · [code](https://github.com/salviromain/chicago-civic-assistant) · [build log](https://github.com/salviromain/chicago-civic-assistant/blob/main/docs/BUILD_LOG.md)
 
