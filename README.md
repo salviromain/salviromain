@@ -35,7 +35,7 @@ Ask about Chicago in plain English and get an answer with a citation for every c
 - **Accurate:** I turned the model's recurring SQL mistakes into [checks in code](https://github.com/salviromain/chicago-civic-assistant/blob/main/app/sql_review.py), raising SQL accuracy from 79% to 98%.
 - **Safe:** generated SQL is parsed, restricted and run read-only. All 32 hostile test queries were refused, and an answer without a valid source becomes a refusal.
 - **Live demo:** Open a saved example for an immediate cited answer, or complete a bot check and ask your own question. No account or API key required.
-- **Performance:** 2.3 s median in the paid-tier evaluation, about $0.003 per question, with 209 tests and an evaluation gate in CI.
+- **Performance:** 2.3 s median in the paid-tier evaluation, about $0.003 per question, with 210 tests and an evaluation gate in CI.
 
 *Python, LangGraph, FastAPI, PostgreSQL + pgvector, Gemini, Docker, Cloud Run, GitHub Actions* · [code](https://github.com/salviromain/chicago-civic-assistant) 
 
