@@ -6,7 +6,7 @@ Italian and French Data scientist and AI engineer in Chicago, open to full-time 
 - **Cut 100+ hours of manual proofing work a week to about 5** with an automated LLM pipeline that costs about $4 a week to run.
 - **First author of a [peer-reviewed AI paper](https://doi.org/10.1007/978-3-032-33195-3_18)** (AGI 2026, Springer) on AI inference, then scaled the research up to lerger models.
 - **Identified $350K in cost-reduction opportunities** with XGBoost cost models for Stellantis EV parts.
-- **Shipped a [recommender you can try live](https://za5m5dw7vhuesvbnqaaxnj5oby0cualw.lambda-url.us-east-1.on.aws/)** and a **[Chicago data assistant]**(https://github.com/salviromain/chicago-civic-assistant) that cites every answer.
+- **Shipped a [recommender you can try live](https://za5m5dw7vhuesvbnqaaxnj5oby0cualw.lambda-url.us-east-1.on.aws/)** and a **[Chicago data assistant](https://github.com/salviromain/chicago-civic-assistant)** that cites every answer.
 - **Two master's degrees:** Computer Science (University of Illinois Chicago) and Data Science & Engineering (Politecnico di Torino, 110/110 cum laude).
 
 [LinkedIn](https://www.linkedin.com/in/romain-salvi-dsml/) · [AGI 2026 paper (Springer)](https://doi.org/10.1007/978-3-032-33195-3_18)
